@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+ClipStack.app/
+*.dmg
+.DS_Store
