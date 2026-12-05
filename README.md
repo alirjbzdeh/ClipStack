@@ -15,7 +15,7 @@ History is kept in memory only and is cleared when the app quits.
 
 ## Installing
 
-1. Download `ClipStack.dmg`, open it and drag **ClipStack** into **Applications**.
+1. **[Download ClipStack.dmg](https://github.com/alirjbzdeh/ClipStack/releases/latest/download/ClipStack.dmg)**, open it and drag **ClipStack** into **Applications**.
 2. Open ClipStack. The first time, macOS blocks it because it isn't from an
    identified developer. Go to **System Settings → Privacy & Security**,
    scroll down and click **Open Anyway**.
