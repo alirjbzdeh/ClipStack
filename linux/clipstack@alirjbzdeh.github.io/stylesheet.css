@@ -1,0 +1,62 @@
+.clipstack-menu {
+  width: 360px;
+}
+
+.clipstack-header {
+  spacing: 8px;
+}
+
+.clipstack-title {
+  font-weight: bold;
+}
+
+.clipstack-dim {
+  color: #9a9a9a;
+  font-size: 0.85em;
+}
+
+.clipstack-clear {
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+.clipstack-clear:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.clipstack-clear:insensitive {
+  color: #6a6a6a;
+}
+
+.clipstack-scroll {
+  max-height: 380px;
+}
+
+.clipstack-row {
+  spacing: 8px;
+}
+
+.clipstack-index {
+  min-width: 12px;
+  color: #9a9a9a;
+  font-size: 0.85em;
+  font-feature-settings: "tnum";
+}
+
+.clipstack-text {
+  font-size: 0.95em;
+}
+
+.clipstack-delete {
+  padding: 2px;
+  border-radius: 99px;
+}
+
+.clipstack-delete:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.clipstack-empty {
+  padding: 24px 0;
+}

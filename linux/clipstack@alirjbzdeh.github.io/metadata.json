@@ -1,0 +1,9 @@
+{
+  "uuid": "clipstack@alirjbzdeh.github.io",
+  "name": "ClipStack",
+  "description": "A tiny clipboard history. Remembers the last 50 things you copied (text and images) so you can bring any of them back. Press Super+Shift+V or click the clipboard icon in the top bar.",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.clipstack",
+  "url": "https://github.com/alirjbzdeh/ClipStack",
+  "version-name": "0.1"
+}

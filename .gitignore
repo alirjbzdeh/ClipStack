@@ -3,3 +3,6 @@
 ClipStack.app/
 *.dmg
 .DS_Store
+
+# Linux build output
+linux/*.zip

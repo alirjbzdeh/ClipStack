@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.clipstack" path="/org/gnome/shell/extensions/clipstack/">
+    <key name="toggle-menu" type="as">
+      <default><![CDATA[['<Super><Shift>v']]]></default>
+      <summary>Open the clipboard history</summary>
+      <description>Keyboard shortcut that opens or closes the ClipStack history.</description>
+    </key>
+  </schema>
+</schemalist>
