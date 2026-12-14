@@ -6,3 +6,6 @@ ClipStack.app/
 
 # Linux build output
 linux/*.zip
+
+# Debian package output
+linux/*.deb
